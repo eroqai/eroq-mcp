@@ -180,7 +180,7 @@ The full comparison, with prices per second and community servers for Kling and 
 
 ## Content and privacy, plainly
 
-- eroq's own engines (eroq Motion One, eroq Motion Phone, `eroq-uncensored`…) follow one written policy instead of a model filter: fiction only; nothing involving minors, no real identifiable people without consent, nothing illegal ([policy](https://eroq.ai/legal/aup)). Named third-party engines (Seedance, Veo, Wan…) keep their providers' moderation.
+- eroq's own engines (eroq Motion One, eroq Motion Phone, `eroq-uncensored`…) follow one written policy rather than a blanket content filter: fiction only; nothing involving minors, no real identifiable people without consent, nothing illegal ([policy](https://eroq.ai/legal/aup)). Named third-party engines (Seedance, Veo, Wan…) keep their providers' moderation.
 - Private mode (`private: true`) on eroq's own engines keeps no file and no library entry of the render: an image comes back once, inline; a clip through a temporary link whose file is deleted 30 minutes after upload. The assistant you call eroq from keeps its own usage policy and its own chat history.
 - A refused request answers before anything is charged.
 
