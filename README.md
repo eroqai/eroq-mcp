@@ -2,12 +2,16 @@
 
 **eroq (eroq.ai) is a private, uncensored AI image and video generator with its own engines; free to start with 40 credits, no card.**
 
+<p align="center">
+  <img src="assets/eroq-video.gif" width="560" alt="A fast cut of videos made on eroq, under the eroq VIDEO title">
+</p>
+
 This repository documents eroq's **MCP server for AI video and image generation**: a hosted, remote server at **`https://eroq.ai/mcp`** (Streamable HTTP) that lets Claude, Cursor, Claude Code, VS Code or ChatGPT make videos, images, speech and songs from a chat. Sign in with OAuth (no key to paste) or send an API key. It is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=ai.eroq/eroq) as `ai.eroq/eroq` and on [Glama](https://glama.ai/mcp/connectors/ai.eroq/eroq).
 
 Prices and the tool list below were read from eroq's live API on **18 December 2026**.
 
 - [Connect it](#connect-it): [Claude](#claude-and-claude-desktop) · [Claude Code](#claude-code) · [Cursor](#cursor) · [VS Code](#vs-code) · [ChatGPT](#chatgpt) · [any MCP client](#any-other-mcp-client)
-- [Tools](#tools) · [What it costs](#what-it-costs) · [Other AI video MCP servers](#other-ai-video-mcp-servers-compared) · [FAQ](#faq)
+- [Tools](#tools) · [What it makes](#what-it-makes) · [What it costs](#what-it-costs) · [Other AI video MCP servers](#other-ai-video-mcp-servers-compared) · [FAQ](#faq)
 
 ## Connect it
 
@@ -57,6 +61,10 @@ claude mcp add --transport http eroq https://eroq.ai/mcp --header "Authorization
 # Local through the CLI (media saved as files in your project)
 claude mcp add eroq --env EROQ_API_KEY=$EROQ_API_KEY -- npx -y @eroq/cli mcp
 ```
+
+When you sign in, eroq shows what the app may do and creates a key just for it, which you can revoke at any time:
+
+<p align="center"><img src="assets/mcp-consent.webp" width="520" alt="The eroq page that opens for Claude Code: generate images, video clips and speech billed to the workspace, see the balance, models, voices and characters, then Allow Claude Code or Cancel"></p>
 
 ### Cursor
 
@@ -113,6 +121,23 @@ Things to ask once it is connected:
 - "Make a 5-second vertical clip of a red kite over the dunes at sunset, with eroq Motion One at 480p."
 - "List eroq's video models with their price per second and pick the cheapest one that does 1080p."
 - "Write a 30-second voiceover for this product and say it with a warm female voice."
+
+## What it makes
+
+The same engines as the eroq studio, called from your assistant. A few renders made on eroq:
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="assets/motion-one-fpv-dive.gif" width="260" alt="An FPV dive down between skyscrapers"><br><sub>eroq Motion One: an FPV dive between towers</sub></td>
+<td align="center" valign="top"><img src="assets/motion-one-jellyfish.gif" width="260" alt="A glowing jellyfish drifting over a desert road at sunset"><br><sub>eroq Motion One: a jellyfish over a desert road</sub></td>
+<td align="center" valign="top"><img src="assets/motion-phone-rooftop.gif" width="150" alt="Two friends dancing on a rooftop, filmed on a phone"><br><sub>eroq Motion Phone: a rooftop dance</sub></td>
+<td align="center" valign="top"><img src="assets/seedance-2-5-lighthouse.gif" width="150" alt="A lighthouse bursting into fireworks at night"><br><sub>Seedance 2.5 on eroq</sub></td>
+</tr>
+</table>
+
+`list_models` returns the same catalogue the studio's model picker shows, with each price:
+
+<p align="center"><img src="assets/studio-video-engines.webp" width="640" alt="The eroq studio's video model picker: eroq Motion Phone, HappyWan, Flux 3.1 Video, eroq Motion One, Seedance 2.5, Veo 3.1, Seedance 2.0, Hailuo 3, Runway Gen-4.5 and more, each with its resolution and credits per second"></p>
 
 ## What it costs
 
