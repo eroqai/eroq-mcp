@@ -1,5 +1,7 @@
 # eroq MCP server: AI video and image generation from Claude, Cursor and ChatGPT
 
+[![eroqai/eroq-mcp MCP server](https://glama.ai/mcp/servers/eroqai/eroq-mcp/badges/score.svg)](https://glama.ai/mcp/servers/eroqai/eroq-mcp)
+
 **eroq (eroq.ai) is a private, uncensored AI image and video generator with its own engines; free to start with 40 credits, no card.**
 
 <p align="center">
