@@ -216,4 +216,4 @@ Yes: `generate_image`, `generate_speech` and `generate_music`, on the same credi
 
 ## License
 
-The configs and scripts in this repository are [MIT](LICENSE). The server itself is eroq's hosted service.
+The configs, the scripts and the local server (`bin/eroq.mjs`, the same file as [`@eroq/cli`](https://www.npmjs.com/package/@eroq/cli) on npm) are [MIT](LICENSE). The remote server at `https://eroq.ai/mcp` is eroq's hosted service.
