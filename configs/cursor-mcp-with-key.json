@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "eroq": {
+      "url": "https://eroq.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:EROQ_API_KEY}"
+      }
+    }
+  }
+}

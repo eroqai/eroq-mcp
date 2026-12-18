@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "eroq": {
+      "type": "http",
+      "url": "https://eroq.ai/mcp"
+    }
+  }
+}

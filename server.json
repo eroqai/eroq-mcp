@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.eroq/eroq",
+  "title": "eroq — AI video, images, voice and music",
+  "description": "Private, uncensored AI image and video generator with its own engines. Free to start, 40 credits.",
+  "version": "1.0.1",
+  "websiteUrl": "https://eroq.ai/mcp",
+  "icons": [
+    {
+      "src": "https://eroq.ai/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://eroq.ai/mcp"
+    }
+  ]
+}

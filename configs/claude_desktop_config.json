@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "eroq": {
+      "command": "npx",
+      "args": ["-y", "@eroq/cli", "mcp"],
+      "env": {
+        "EROQ_API_KEY": "eroq_sk_YOUR_KEY"
+      }
+    }
+  }
+}
