@@ -1,0 +1,36 @@
+{
+  "name": "@eroq/cli",
+  "version": "0.2.0",
+  "description": "eroq.ai in your terminal — generate images, video and speech, rent cloud GPUs with Blender, plus a built-in MCP server for Claude Code, Codex and any MCP client.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "eroq": "bin/eroq.mjs"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "eroq",
+    "mcp",
+    "model-context-protocol",
+    "image-generation",
+    "video-generation",
+    "text-to-speech",
+    "gpu",
+    "blender",
+    "cli"
+  ],
+  "homepage": "https://eroq.ai/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eroqai/eroq-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/eroqai/eroq-mcp/issues"
+  },
+  "mcpName": "ai.eroq/eroq"
+}
